@@ -1,19 +1,22 @@
 ---
-theme: none
+theme: default
 title: "Crea tu propia skill para OpenClaw"
 info: |
   ## Caso mostro-skill
   Cómo un agente IA creó un proyecto funcional mientras su humano hacía las compras.
 
   Francisco Calderón — negrunch@mostro.network
+class: text-center
 author: Francisco Calderón
 keywords: openclaw,mostro,bitcoin,p2p,ai,skills,nostr
 download: true
 exportFilename: mostro-skill-talk
 highlighter: shiki
 drawings:
-  persist: false
-transition: slide-left
+  persist: true
+transition: fade-out
+fonts:
+  mono: 'Fira Code'
 mdc: true
 ---
 
@@ -28,44 +31,8 @@ mdc: true
   color: #e0e0e0;
 }
 
-h1, h2, h3 {
-  color: #00ff41 !important;
-}
-
 strong {
   color: #f5a623;
-}
-
-code {
-  background: #1a1a2e !important;
-  color: #00ff41 !important;
-}
-
-blockquote {
-  border-left: 4px solid #00ff41;
-  background: rgba(0, 255, 65, 0.05);
-  padding: 1rem;
-  border-radius: 0 8px 8px 0;
-}
-
-a {
-  color: #00ff41 !important;
-}
-
-.text-green {
-  color: #00ff41;
-}
-
-.text-gold {
-  color: #f5a623;
-}
-
-.text-red {
-  color: #ff4444;
-}
-
-.text-gray {
-  color: #888;
 }
 
 .cyber-border {
@@ -80,20 +47,16 @@ a {
 }
 </style>
 
-# Crea tu propia skill para OpenClaw
+# Crea tu propia skill para OpenClaw {.font-mono .text-green-400}
 
-## Caso: mostro-skill
+## Caso: mostro-skill {.text-gray-400 .font-mono}
 
 <div class="mt-12 flex items-center gap-4">
-  <img src="/images/mostro-logo.png" class="h-16 rounded" />
-  <div>
-    <p class="text-lg">Francisco Calderón</p>
-    <p class="text-sm text-gray">negrunch@mostro.network</p>
-  </div>
+  <img src="/images/mostro-openclaw-mascots.png" class="h-48 mx-auto mb-8 rounded-lg" />
 </div>
 
 <div class="abs-br m-6 text-sm text-gray">
-  ⚡ Bitcoin P2P · Nostr · Lightning Network
+  ⚡ Francisco Calderón · negrunch@mostro.network
 </div>
 
 <!--
@@ -170,8 +133,8 @@ La conclusión de esa conversación fue clara: **inviable.**
 </div>
 
 <div class="mt-8 text-center text-2xl">
-  <span class="text-red">Demasiado costoso.</span>
-  <span class="text-red">Demasiado complejo.</span>
+  <span class="text-red">Demasiado costoso. </span>
+  <span class="text-red">Demasiado complejo. </span>
   <span class="text-red">Demasiado frágil.</span>
 </div>
 
@@ -223,7 +186,7 @@ No es un chatbot. Es un **desarrollador autónomo** con contexto completo del pr
 
 </div>
 <div class="w-48">
-  <img src="/images/mostronator-dark.png" class="rounded-lg" />
+  <img src="/images/mostronator-cyborg.png" class="rounded-lg" />
 </div>
 </div>
 
@@ -350,7 +313,7 @@ El agente lee `SKILL.md` y sabe **exactamente qué hacer**, qué herramientas us
 <div class="flex gap-6 items-start">
 <div class="flex-1">
 
-La skill que conecta cualquier agente OpenClaw con **Mostro**:
+La skill que conecta cualquier agente de IA  con **Mostro**:
 
 - 📡 Conectar con **relays Nostr**
 - 🔐 Cifrar/descifrar mensajes **(NIP-59)**
@@ -534,16 +497,16 @@ layout: center
 
   💻 [github.com/MostroP2P](https://github.com/MostroP2P)
 
-  🐦 [@MostroP2P](https://x.com/MostroP2P)
+  𝕏 [@MostroP2P](https://x.com/MostroP2P)
 
   </div>
   <div class="cyber-border text-center">
 
+  🧑‍🤝‍🧑 [mostro.community](https://mostro.community)
+
   🤖 [openclaw.ai](https://openclaw.ai)
 
   📦 [clawhub.com](https://clawhub.com)
-
-  💬 [discord.gg/clawd](https://discord.com/invite/clawd)
 
   </div>
   </div>

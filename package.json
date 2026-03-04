@@ -8,5 +8,8 @@
   },
   "devDependencies": {
     "@slidev/cli": "^52.0.0"
+  },
+  "dependencies": {
+    "@slidev/theme-default": "^0.25.0"
   }
 }
